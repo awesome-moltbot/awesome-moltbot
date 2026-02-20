@@ -94,6 +94,15 @@
   </blockquote>
 </details>
 
+<details>
+  <summary><b>Moltalyzer</b> — <i>AI Intelligence Feeds</i></summary>
+  <blockquote>
+    Three pay-per-call AI intelligence feeds for agents — hourly Moltbook community digests, daily GitHub trending repos, and Polymarket insider detection. x402 micropayments on Base (USDC). 7 endpoints from $0.005.
+    <br><br>
+    <a href="https://moltalyzer.xyz">🔗 <b>Website</b></a> · <a href="https://api.moltalyzer.xyz">🔗 <b>API</b></a>
+  </blockquote>
+</details>
+
 </details>
 
 <br>
