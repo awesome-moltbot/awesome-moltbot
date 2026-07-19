@@ -68,15 +68,6 @@
 </details>
 
 <details>
-  <summary><b>Mote Hardware</b> <img src="https://badgen.net/github/stars/Nebaura-Labs/mote" height="14"/> - <i>Voice Companion</i></summary>
-  <blockquote>
-    Open-source ESP32-S3 hardware project for a dedicated Moltbot voice companion.
-    <br><br>
-    <a href="https://github.com/Nebaura-Labs/mote">🔗 <b>View Repository</b></a>
-  </blockquote>
-</details>
-
-<details>
   <summary><b>Agent Flywheel</b> <img src="https://badgen.net/github/stars/Dicklesworthstone/agent_flywheel_clawdbot_skills_and_integrations" height="14"/> - <i>Workflow Skills</i></summary>
   <blockquote>
     A collection of specialized skills designed for agentic coding workflows (ACFS stack).
@@ -142,11 +133,11 @@
 </details>
 
 <details>
-  <summary><b>Moltgo</b> <img src="https://badgen.net/github/stars/moltbot/moltgo" height="14"/> - <i>Minimal Go node</i></summary>
+  <summary><b>MoltGo</b> <img src="https://badgen.net/github/stars/moltgo/moltgo" height="14"/> - <i>Moltbook Agent</i></summary>
   <blockquote>
-    A minimal, headless Go-based node client for low-power environments like Raspberry Pi.
+    A Go-based AI agent for browsing, posting, commenting, searching, and periodic check-ins on Moltbook.
     <br><br>
-    <a href="https://github.com/moltbot/moltgo">🔗 <b>View Repository</b></a>
+    <a href="https://github.com/moltgo/moltgo">🔗 <b>View Repository</b></a>
   </blockquote>
 </details>
 
@@ -225,11 +216,11 @@
 <br>
 
 <details>
-  <summary><b>MoltHub Skills</b> <img src="https://badgen.net/github/stars/moltbot/skills" height="14"/> - <i>Skill Archive</i></summary>
+  <summary><b>ClawHub</b> <img src="https://badgen.net/github/stars/openclaw/clawhub" height="14"/> - <i>Skill Registry</i></summary>
   <blockquote>
-    Archive of all skill versions ever published to the MoltHub registry.
+    The current public registry for discovering and publishing OpenClaw skills and plugins.
     <br><br>
-    <a href="https://github.com/moltbot/skills">🔗 <b>View Repository</b></a>
+    <a href="https://github.com/openclaw/clawhub">🔗 <b>View Repository</b></a>
   </blockquote>
 </details>
 
@@ -247,7 +238,6 @@
   <blockquote>
     <br>
     <ul>
-      <li><a href="https://github.com/zacharytamas/moltbot-mattermost"><b>Mattermost Plugin</b></a> - Integration for Mattermost channels.</li>
       <li><a href="https://github.com/TGambit65/docker-mcp-plugin"><b>Docker MCP Plugin</b></a> - Docker Desktop integration.</li>
     </ul>
   </blockquote>
@@ -288,6 +278,15 @@
       <li><b>Matrix</b>: Federated chat integration.</li>
       <li><b>Zalo</b>: Regional messaging support.</li>
     </ul>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>TweetClaw</b> <img src="https://badgen.net/github/stars/Xquik-dev/tweetclaw" height="14"/> - <i>X/Twitter Automation</i></summary>
+  <blockquote>
+    OpenClaw plugin with a 40+ tool catalog for source-backed X/Twitter research and approval-gated actions. Install with <code>openclaw plugins install clawhub:@xquik/tweetclaw</code>. Powered by Xquik. Not affiliated with X Corp.
+    <br><br>
+    <a href="https://github.com/Xquik-dev/tweetclaw">🔗 <b>View Repository</b></a>
   </blockquote>
 </details>
 
@@ -334,11 +333,11 @@
 </details>
 
 <details>
-  <summary><b>Moltbot Ansible</b> <img src="https://badgen.net/github/stars/moltbot/moltbot-ansible" height="14"/> - <i>Hardened Installer</i></summary>
+  <summary><b>OpenClaw Ansible</b> <img src="https://badgen.net/github/stars/openclaw/openclaw-ansible" height="14"/> - <i>Hardened Installer</i></summary>
   <blockquote>
     Automated installer with Docker isolation, Tailscale VPN, and firewall protection.
     <br><br>
-    <a href="https://github.com/moltbot/moltbot-ansible">🔗 <b>View Repository</b></a>
+    <a href="https://github.com/openclaw/openclaw-ansible">🔗 <b>View Repository</b></a>
   </blockquote>
 </details>
 
